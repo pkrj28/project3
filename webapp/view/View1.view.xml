@@ -1,0 +1,31 @@
+<mvc:View
+    controllerName="com.project3.project3.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="page"  title="{i18n>title}" >
+        <content>
+        <VBox class="sapUiSmallMargin">
+           <Label text="Number1" labelFor="Number1" design="Bold"  />
+		       <Input id="Number1" type="Number"
+                     width="10rem"
+                       placeholder="Enter Number" 
+                       />
+           <Label text="Number2" labelFor="Number2" design="Bold" />
+		       <Input id="Number2"  type="Number"
+                        width="10rem"
+                       placeholder="Enter Number" />
+            <HBox >
+        	<Button text="+" press="onPlus" />
+            <Button text="-" press="onMinus" />
+            <Button text="/" press="onDevide" />
+            <Button text="*" press="onMultiply" />
+            </HBox>
+            <Label text="Result" labelFor="Result " design="Bold" />
+		       <Input id="Result"  type="Number"
+                       editable="false"
+                         width="10rem"
+                       placeholder="Result" />            
+          </VBox>   
+        </content>
+    </Page>
+</mvc:View>
